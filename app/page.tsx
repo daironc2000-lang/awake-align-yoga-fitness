@@ -205,12 +205,12 @@ export default function Page() {
         </div>
 
         <Tabs defaultValue="current-state" className="gap-8">
-          <TabsList className="h-auto flex-wrap justify-start gap-2 bg-transparent p-0">
+          <TabsList className="!h-auto w-full flex-col items-stretch justify-start gap-2 bg-transparent p-0 md:w-fit md:flex-row md:flex-wrap">
             {quoteCategories.map((category) => (
               <TabsTrigger
                 key={category.id}
                 value={category.id}
-                className="rounded-full border border-border bg-card px-5 py-2 text-xs font-mono uppercase tracking-[0.14em] text-muted-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/50 data-[state=active]:border-primary data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-md data-[state=active]:shadow-primary/20"
+                className="h-auto min-h-10 w-full flex-none rounded-full border border-border bg-card px-5 py-2 text-xs font-mono uppercase tracking-[0.14em] text-muted-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/50 data-[state=active]:border-primary data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-md data-[state=active]:shadow-primary/20 md:w-auto"
               >
                 {category.label}
               </TabsTrigger>
