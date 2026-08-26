@@ -74,6 +74,7 @@
   --chart-4: oklch(0.371 0 0);
   --chart-5: oklch(0.269 0 0);
   --radius: 0.625rem;
+  --mobile-pink: oklch(0.89 0.055 12);
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.205 0 0);
@@ -175,7 +176,8 @@ body {
 
 @media (max-width: 767px) {
   .wellness-page {
-    background-image: linear-gradient(to bottom, color-mix(in oklch, var(--background) 78%, transparent), color-mix(in oklch, var(--background) 86%, transparent)), url('/images/awake-align-wellness-bg.png');
+    background-color: var(--mobile-pink);
+    background-image: linear-gradient(to bottom, color-mix(in oklch, var(--mobile-pink) 72%, transparent), color-mix(in oklch, var(--mobile-pink) 82%, transparent)), url('/images/awake-align-wellness-bg.png');
     background-position: center top;
     background-size: auto, auto 100%;
     background-attachment: scroll;
