@@ -168,20 +168,11 @@ body {
 }
 
 .wellness-page {
-  background-image: linear-gradient(to bottom, color-mix(in oklch, var(--background) 94%, transparent), color-mix(in oklch, var(--background) 97%, transparent)), url('/images/awake-align-wellness-bg.png');
+  background-color: var(--mobile-pink);
+  background-image: linear-gradient(to bottom, color-mix(in oklch, var(--mobile-pink) 72%, transparent), color-mix(in oklch, var(--mobile-pink) 82%, transparent)), url('/images/awake-align-wellness-bg.png');
   background-position: center top;
   background-size: cover;
-  background-attachment: fixed;
-}
-
-@media (max-width: 767px) {
-  .wellness-page {
-    background-color: var(--mobile-pink);
-    background-image: linear-gradient(to bottom, color-mix(in oklch, var(--mobile-pink) 72%, transparent), color-mix(in oklch, var(--mobile-pink) 82%, transparent)), url('/images/awake-align-wellness-bg.png');
-    background-position: center top;
-    background-size: auto, auto 100%;
-    background-attachment: scroll;
-  }
+  background-attachment: scroll;
 }
 }
 
