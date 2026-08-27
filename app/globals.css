@@ -162,7 +162,7 @@
     @apply border-border outline-ring/50;
   }
 body {
-  background: var(--background);
+  background: var(--mobile-pink);
   color: var(--foreground);
   font-family: var(--font-geist), Arial, Helvetica, sans-serif;
 }
