@@ -118,7 +118,7 @@ const quoteCategories = [
 
 export default function Page() {
   return (
-    <main className="wellness-page min-h-screen overflow-hidden bg-background text-foreground">
+    <main className="wellness-page min-h-screen overflow-hidden bg-transparent text-foreground">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-10" aria-label="Primary">
         <a href="#top" className="group flex items-center gap-3">
           <Image
@@ -174,7 +174,7 @@ export default function Page() {
         </div>
       </section>
 
-      <section id="reality" className="border-y border-border bg-card">
+      <section id="reality" className="border-y border-border bg-transparent">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-[0.7fr_1.3fr] lg:px-10 lg:py-28">
           <Reveal><div><p className="font-mono text-xs uppercase tracking-[0.24em] text-primary">01 / Current state</p><h2 className="mt-5 max-w-sm font-serif text-4xl leading-tight tracking-tight sm:text-5xl">The audience is carrying more than a workout problem.</h2></div></Reveal>
           <div className="grid gap-10">
@@ -239,7 +239,7 @@ export default function Page() {
         </Tabs>
       </section>
 
-      <section className="border-y border-border bg-card">
+      <section className="border-y border-border bg-transparent">
         <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:px-10 lg:py-28">
           <Reveal>
             <div>
